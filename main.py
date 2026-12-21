@@ -1,5 +1,5 @@
 ﻿from modelos import PedidoSuporte
-from classificador import classificar
+from classificador_claude import classificar
 
 pedidos = [
     PedidoSuporte(id=1, texto="URGENTE: não consigo entrar na minha conta", email_cliente="ana@email.com"),
